@@ -1,0 +1,36 @@
+# Idemo li?
+
+> Idemo li? is a Bosnian language learning app for Turkish speakers (Android and iOS). All explanations, translations and pronunciation guides are in Turkish. The name means "Shall we go?" in Bosnian.
+
+Idemo li? ("Gidelim mi?") Türkçe konuşanlar için hazırlanmış bir Boşnakça öğrenme uygulamasıdır. Kelimelerin anlamı ve okunuşu, dil bilgisi açıklamaları ve diyalog çevirileri Türkçe verilir. Yetişkin modu ve ebeveyn parolalı ayrı bir çocuk modu vardır.
+
+- Platformlar: Android telefon ve tablet (Google Play), iPhone ve iPad (App Store); mağazalarda yayına çıkmak üzere
+- Fiyat: ücretsiz indirilecek; hesap açmak gerekmez; internetsiz çalışır
+- Hedef kitle: Boşnakçayı sıfırdan öğrenmek isteyen Türkçe konuşanlar, Türkiye'deki Boşnak ve Sancak kökenli aileler, çocuklarına Boşnakça öğretmek isteyen ebeveynler
+- İçerik: A1–C2 arası 6.374 sesli kelime kartı (324 kategori), 1.000 Türkçe kökenli kelime, 40 dil bilgisi dersi, 24 cümle kalıbı, 28 diyalog, okuma metinleri ve sesli hikâyeler, 16 oyun, 20 çocuk şarkısı, Bosna ve Sancak kültürü
+- Çocuk modu: 1.506 resimli kelime, şarkılar, sesli hikâyeler, oyunlar; yetişkin moduna geçiş ebeveyn parolasıyla korunur
+- İletişim: iletisim@idemoli.com
+- Instagram: https://www.instagram.com/idemolibosnakca/ · YouTube: https://www.youtube.com/@idemolibosnakca · Facebook: https://www.facebook.com/idemolibosnakca
+
+## Uygulama
+
+- [Ana sayfa](https://idemoli.com/): uygulamanın özellikleri, demolar ve sık sorulanlar
+- [Hakkında](https://idemoli.com/hakkinda.html): uygulamanın amacı ve hikâyesi
+
+## Ücretsiz Boşnakça rehberleri (Türkçe)
+
+- [Boşnakça nasıl öğrenilir?](https://idemoli.com/bosnakca-nasil-ogrenilir.html): zorluk, süre, evde çalışma, sıfırdan 8 haftalık plan
+- [Türkçe konuşanlar için Boşnakça](https://idemoli.com/turkce-konusanlar-icin-bosnakca.html): ortak kelimeler, yalancı eşler, ilk 20 kelime
+- [Boşnakça alfabe ve okunuş](https://idemoli.com/bosnakca-alfabe.html): 30 harf ve Türkçe okunuşları
+- [Boşnakça günlük cümleler](https://idemoli.com/bosnakca-gunluk-cumleler.html): selamlaşma, tanışma, alışveriş, kafe, yol sorma
+- [Boşnakça kelimeler](https://idemoli.com/bosnakca-kelimeler.html): Türkçe kökenli kelimeler, sayılar, aile, renkler
+- [Boşnakça gramer](https://idemoli.com/bosnakca-gramer.html): alfabe, 7 hâl, cinsiyet, şimdiki zaman, fiil görünüşü
+- [Sancak Boşnakçası](https://idemoli.com/sancak-bosnakcasi.html): Sancak ağzının özellikleri ve kelimeleri
+- [Çocuklara Boşnakça](https://idemoli.com/cocuklara-bosnakca.html): aileler için yöntemler ve ilk kelimeler
+
+## Vodiči na bosanskom
+
+- [Bosanski za govornike turskog](https://idemoli.com/bs/bosanski-za-govornike-turskog.html)
+- [Bosanske riječi](https://idemoli.com/bs/bosanske-rijeci.html)
+- [Bosanska gramatika](https://idemoli.com/bs/bosanska-gramatika.html)
+- [Sandžački govor](https://idemoli.com/bs/sandzacki-govor.html)

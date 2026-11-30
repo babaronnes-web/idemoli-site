@@ -150,10 +150,11 @@ h1,h2,h3{text-wrap:balance}
 
 /* ---- 2026-11 güncellemesi ---- */
 .hero2 .kicker{margin:4px 0 6px}
-h1.slogan{font:700 clamp(28px,3.3vw,40px)/1.14 var(--serif)!important;color:var(--navy);letter-spacing:-.3px;margin:0}
-h1.slogan span{display:block;color:var(--navy)}
-h1.slogan span:nth-child(2){color:var(--teal)}
-h1.slogan span:nth-child(3){color:var(--coral)}
+.hero2 h1.kicker{font:700 14px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--coral)}
+.hero2 .slogan{font:700 clamp(28px,3.3vw,40px)/1.14 var(--serif)!important;color:var(--navy);letter-spacing:-.3px;margin:0}
+.hero2 .slogan span{display:block;color:var(--navy)}
+.hero2 .slogan span:nth-child(2){color:var(--teal)}
+.hero2 .slogan span:nth-child(3){color:var(--coral)}
 .btn-cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 24px;border-radius:14px;background:var(--coral);color:#fff;font:700 18px var(--sans);text-decoration:none;border:0;box-shadow:0 4px 0 #B8402F;cursor:pointer}
 .btn-cta:hover{filter:brightness(1.05)}.btn-cta:active{transform:translateY(2px);box-shadow:0 2px 0 #B8402F}
 .btn-cta:disabled{opacity:.6;cursor:wait}
